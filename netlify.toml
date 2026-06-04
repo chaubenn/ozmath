@@ -1,0 +1,32 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+    [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "GET, POST, OPTIONS"
+    Access-Control-Allow-Headers = "Origin, X-Requested-With, Content-Type, Accept"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Content-Security-Policy = """
+      default-src 'self' 'unsafe-inline' 'unsafe-eval';
+      img-src 'self' data: https:;
+      connect-src 'self' api.openai.com;
+      font-src 'self' data: https: fonts.gstatic.com fonts.googleapis.com cdn.jsdelivr.net;
+      frame-src 'self' *.google.com drive.google.com;
+      script-src 'self' 'unsafe-inline' 'unsafe-eval' *.cloudflare.com code.jquery.com cdn.jsdelivr.net;
+      style-src 'self' 'unsafe-inline' fonts.googleapis.com cdn.jsdelivr.net;
+      worker-src 'self' blob:;
+      child-src 'self' blob:;
+      """

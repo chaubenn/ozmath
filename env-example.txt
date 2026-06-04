@@ -1,0 +1,4 @@
+# Copy to .env and fill in values. Never commit .env.
+
+# Optional — enables AI grading of written answers (see README)
+VITE_OPENAI_API_KEY=sk-your-openai-api-key-here

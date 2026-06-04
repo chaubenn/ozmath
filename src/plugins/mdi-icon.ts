@@ -1,0 +1,43 @@
+import { 
+  mdiClose, 
+  mdiAccountCircle, 
+  mdiHome, 
+  mdiCircle, 
+  mdiEye, 
+  mdiEyeOff,
+  mdiLock,
+  mdiCrown,
+  mdiCreditCard,
+  mdiPackageVariant,
+  mdiCalendar,
+  mdiCog,
+  mdiCancel,
+  mdiArrowLeft,
+  mdiAlertCircle,
+  mdiTrophy,
+  mdiCheckCircle,
+  mdiClipboardTextOutline,
+  mdiCheck
+} from '@mdi/js';
+
+export const icons = {
+  close: mdiClose,
+  home: mdiHome,
+  accountCircle: mdiAccountCircle,
+  circle: mdiCircle,
+  eye: mdiEye,
+  eyeOff: mdiEyeOff,
+  lock: mdiLock,
+  crown: mdiCrown,
+  creditCard: mdiCreditCard,
+  packageVariant: mdiPackageVariant,
+  calendar: mdiCalendar,
+  cog: mdiCog,
+  cancel: mdiCancel,
+  arrowLeft: mdiArrowLeft,
+  alertCircle: mdiAlertCircle,
+  trophy: mdiTrophy,
+  checkCircle: mdiCheckCircle,
+  clipboardTextOutline: mdiClipboardTextOutline,
+  check: mdiCheck
+};
