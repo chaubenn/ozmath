@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/images/OzMath-1-white-bg.png" alt="OzMath logo" width="320" />
+</p>
+
 # OzMath
 
 Vue 3 practice app for Queensland senior mathematics: **Mathematical Methods** and **Specialist Mathematics** problem banks, practice exams, progress on the dashboard, and optional AI grading. All progress is stored in the browser (`localStorage`); no backend database or payments.
@@ -82,7 +86,3 @@ npm run lint       # ESLint
 | `sidebar_opened_groups` | Sidebar expand state |
 
 Clear site data in the browser to reset progress.
-
-## Publishing
-
-If this repo ever contained secrets in git history, rotate keys before going public. See [docs/PUBLISHING.md](./docs/PUBLISHING.md).
