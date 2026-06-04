@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/images/OzMath-1-white-bg.png" alt="OzMath logo" width="320" />
+  <img src="public/images/OzMath-1-white-bg.png" alt="OzMath logo" width="700" />
 </p>
 
 # OzMath
